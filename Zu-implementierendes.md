@@ -1,0 +1,5 @@
+- Partikelsystem einbauen für Dreck oder ähnliches.
+- Godrays
+- Caustics
+- Tiefenunschärfe
+- Bloom / generelle unschärfe
